@@ -43,7 +43,7 @@ class CustomUserManager(BaseUserManager):
 
 
 class CustomUser(AbstractBaseUser, PermissionsMixin):
-    """User who logs in with meail."""
+    """User who logs in with email."""
 
     EMAIL_MAX_LEN = 254
     FULL_NAME_MAX_LEN = 150
